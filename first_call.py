@@ -50,3 +50,6 @@ except requests.exceptions.RequestException as error:
   print("The call failed:", error)
 
 #Step 4: put the project on GitHub
+#Done. I created a new repository on GitHub and pushed the project files to it. The .gitignore file was updated to exclude sensitive information and unnecessary files from being uploaded.
+#Step 5: virtual environment and .env file
+#A virtual environment gives this project its own set of Python packages, so projects don't interfere with each other. A .env file holds secrets like API keys, so they never sit in your code.
