@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+
+#This stops your API keys and virtual environment from ever being uploaded.
