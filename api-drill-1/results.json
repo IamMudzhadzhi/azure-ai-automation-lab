@@ -1,0 +1,27 @@
+{
+  "data": {
+    "objects": [
+      {
+        "from": {
+          "code": "USD",
+          "name": "United States dollar",
+          "symbol": "$"
+        },
+        "to": {
+          "code": "EUR",
+          "name": "Euro",
+          "symbol": "\u20ac"
+        },
+        "amount": 100,
+        "rate": 0.92570158,
+        "result": 92.570158,
+        "as_of": 1796947200
+      }
+    ],
+    "meta": {
+      "total": 1,
+      "request_id": "74c31f02-0142-414c-9755-cd42bbfcf4a1",
+      "duration": 75
+    }
+  }
+}
