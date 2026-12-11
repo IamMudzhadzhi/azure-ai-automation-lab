@@ -16,11 +16,7 @@ except requests.exceptions.RequestException as error:
 
 
 #STEPS TO UPLOAD TO GITHUB USING POWERSHELL
-#1---CLONE THE REPOSITORY
-#git clone https://github.com
-#cd REPO-NAME
-
-#2---Stage, commit, and push
-#git add file.txt
-#git commit -m "Add file.txt"
+#git status
+#git add
+#git commit -m "ADD FILES TO REPOSITORY"
 #git push
